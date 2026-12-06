@@ -1,7 +1,7 @@
 %bcond_with wlroots
 
 Name:           gamescope
-Version:        3.17.0
+Version:        3.17.1
 Release:        1
 Summary:        SteamOS session compositing window manager
 Group:          System/Libraries
@@ -110,6 +110,10 @@ sed -i 's^../thirdparty/SPIRV-Headers/include/spirv/^/usr/include/spirv/^' src/m
 #sed -i '\/stb/d' meson.build
 #sed -i '\/force_fallback/d' meson.build # NO!
 #sed -i '/force_fallback_for/s/libliftoff,//' meson.build
+
+#FIXME temporarily allow old libdisplay-info
+sed -i "/'libdisplay-info'/,/)/ s/>= 0\.4\.0/>= 0.3.0/" src/meson.build
+
 
 # Needed as of Clang 23 RC:  error: module declaration must not come from an #include directive 342 | module _module;
 export CXXFLAGS="%{optflags} -fno-cxx-modules"
