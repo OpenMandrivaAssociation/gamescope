@@ -2,7 +2,7 @@
 
 Name:           gamescope
 Version:        3.17.3
-Release:        1
+Release:        2
 Summary:        SteamOS session compositing window manager
 Group:          System/Libraries
 License:        BSD
@@ -112,7 +112,7 @@ sed -i 's^../thirdparty/SPIRV-Headers/include/spirv/^/usr/include/spirv/^' src/m
 #sed -i '/force_fallback_for/s/libliftoff,//' meson.build
 
 #FIXME temporarily allow old libdisplay-info
-sed -i "/'libdisplay-info'/,/)/ s/>= 0\.4\.0/>= 0.3.0/" src/meson.build
+#sed -i "/'libdisplay-info'/,/)/ s/>= 0\.4\.0/>= 0.3.0/" src/meson.build
 
 
 # Needed as of Clang 23 RC:  error: module declaration must not come from an #include directive 342 | module _module;
