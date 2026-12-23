@@ -1,8 +1,8 @@
 %bcond_with wlroots
 
 Name:           gamescope
-Version:        3.17.3
-Release:        2
+Version:        3.17.4
+Release:        1
 Summary:        SteamOS session compositing window manager
 Group:          System/Libraries
 License:        BSD
